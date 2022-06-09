@@ -2,7 +2,11 @@
 
 ---------------------------------
 
-## The basic architecture consists of a group of servers fully or partially connected to each other and forming up the graph.
+The basic architecture consists of a group of servers fully or partially connected to each other and forming up the graph.
+
+Stack:
+
+> Rust & Cargo
 
 Features:
 
@@ -12,4 +16,6 @@ Features:
 
 ### v0.2
 > * Be able to take in HTTP requests from HTTP Client in the form of REST API.
+
+
 
