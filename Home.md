@@ -20,6 +20,8 @@ Features:
 ## Architecture 
 
 ### v0.1 - Simple Sync Server
-![Scrap Note-363](https://user-images.githubusercontent.com/29791540/173214459-806c20b5-3465-454e-8cc2-6a2f4599b574.jpg)
+![v0.1](https://user-images.githubusercontent.com/29791540/173214459-806c20b5-3465-454e-8cc2-6a2f4599b574.jpg)
 
+### v0.2 - Simultaneously handle clients & servers
+![v0.2](https://user-images.githubusercontent.com/29791540/173214766-1734b40d-0ba1-46a9-9db7-fe0f120c181b.jpg)
 
