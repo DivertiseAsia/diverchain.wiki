@@ -10,11 +10,18 @@ Stack:
 
 Features:
 
-### v0.1 
+### v0.1.0 
 > * Be able to read the configuration file and connect to the other server in the config.
 > * Be able to broadcast a single piece of "text" string to the whole network.
 
-### v0.2
+### v0.1.5
+> * Support the following command set:
+>> > REGISTER <client_id> - Register a particular client_id to map to a certain TcpStream for later use(e.g. direct msg).
+>> > BROADCAST <msg> - Broadcast the message <msg> to every client.
+>> > RENAME <old_client_id> <new_client_id> - Rename the old_client_id to new_client_id.
+>> > SEND <client_id> <msg> - Send a direct message to a single client.
+
+### v0.2.0
 > * Be able to take in HTTP requests from HTTP Client in the form of REST API.
 
 ## Architecture 
