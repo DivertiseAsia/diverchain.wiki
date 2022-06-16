@@ -30,10 +30,10 @@ Features:
 > > * `TASKDEL <task_id>`
 
 ### v0.1.6
-> * Support the following task command set:
-> > * `TASKLIST` - List all tasks store in the server(in-memory list for now).
-> > * `TASKADD <task> <duedate>? <detail>?` - Add the task, return task unique id.
-> > * `TASKDEL <task_id>`
+> * Support the following server command set:
+> > * `SERVERJOIN` - Try to connect to another server.
+> > * `SYNCUSER` - Sync all client_id among all servers.
+> > * `SYNCTASK` - Sync tasks among all server.
 
 ### v0.2.0
 > * Be able to take in HTTP requests from HTTP Client in the form of REST API.
