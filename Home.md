@@ -30,13 +30,14 @@ Features:
 > > * `TASKDEL <task_id>`
 
 ### v0.2.0
-> * Be able to take in HTTP requests from HTTP Client in the form of REST API.
-
-### v0.2.2
 > * Support the following server command set:
-> > * `SERVERJOIN` - Try to connect to another server.
 > > * `SYNCUSER` - Sync all client_id among all servers.
 > > * `SYNCTASK` - Sync tasks among all server.
+> > * `SERVERLIST` - List the whole networks serverlist(nodes)
+
+### v0.3.0
+> * Be able to take in HTTP requests from HTTP Client in the form of REST API.
+
 
 ## Architecture 
 
