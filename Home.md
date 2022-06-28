@@ -30,10 +30,11 @@ Features:
 > > * `TASKDEL <task_id>`
 
 ### v0.2.0
-> * Support the following server command set:
-> > * `SYNCUSER` - Sync all client_id among all servers.
-> > * `SYNCTASK` - Sync tasks among all server.
-> > * `SERVERLIST` - List the whole networks serverlist(nodes)
+> * Support the following server command set to form server cluster:
+> > * `RELAY <server_id> <original_cmd>` — Relay the original command and envelop it with the passing server_id.
+> > * `SERVERREG <server_id> <passcode>` - Register the server to the target node. This command should get reject if the current server_id exists or passcode incorrect.
+> > * `SERVERLIST` - List the whole networks serverlist(nodes) TBD how it works.
+
 
 ### v0.3.0
 > * Be able to take in HTTP requests from HTTP Client in the form of REST API.
