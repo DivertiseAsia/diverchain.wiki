@@ -38,7 +38,11 @@ Features:
 
 ### v0.3.0
 > * Be able to take in HTTP requests from HTTP Client in the form of REST API.
-
+> > * `GET /tasks` - List all the tasks in JSON Format and return via HTTP Protocol
+> > * `POST /tasks` - Create a task using JSON Request body
+> > * `PUT /tasks/<id>` - Destructive update(replacement) the task with id using JSON Request body
+> > * `PATCH /tasks/<id>` - Partial update the task with id using JSON Request body
+> > * `DELETE /tasks/<id>` - Delete a particular task with id
 
 ## Architecture 
 
