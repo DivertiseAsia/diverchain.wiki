@@ -44,6 +44,12 @@ Features:
 > > * `PATCH /tasks/<id>` - Partial update the task with id using JSON Request body
 > > * `DELETE /tasks/<id>` - Delete a particular task with id
 
+### v0.4.0
+> * Introducing cryptographic module.
+> > * Implement hash function that provide sha256
+> > * Implement RSA keypair generation
+> > * Implement Signing & Verification of key
+
 ## Architecture 
 
 ### v0.1 - Simple Sync Server
@@ -52,3 +58,4 @@ Features:
 ### v0.2 - Simultaneously handle clients & servers
 ![v0.2](https://user-images.githubusercontent.com/29791540/173214766-1734b40d-0ba1-46a9-9db7-fe0f120c181b.jpg)
 
+### v0.4 - Simultaneously handle clients & servers
