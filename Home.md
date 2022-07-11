@@ -52,10 +52,17 @@ Features:
 
 ## Architecture 
 
-### v0.1 - Simple Sync Server
-![v0.1](https://user-images.githubusercontent.com/29791540/173214459-806c20b5-3465-454e-8cc2-6a2f4599b574.jpg)
+### v0.4 - Crypto intro
+![image](https://user-images.githubusercontent.com/29791540/178176065-2f053b97-f26a-4302-88e8-0a50f88c530d.png)
+
 
 ### v0.2 - Simultaneously handle clients & servers
 ![v0.2](https://user-images.githubusercontent.com/29791540/173214766-1734b40d-0ba1-46a9-9db7-fe0f120c181b.jpg)
 
-### v0.4 - Simultaneously handle clients & servers
+
+### v0.1 - Simple Sync Server
+![v0.1](https://user-images.githubusercontent.com/29791540/173214459-806c20b5-3465-454e-8cc2-6a2f4599b574.jpg)
+
+
+
+
