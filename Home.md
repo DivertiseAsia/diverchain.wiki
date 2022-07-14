@@ -50,6 +50,9 @@ Features:
 > > * Implement RSA keypair generation
 > > * Implement Signing & Verification of key
 
+### v0.4.1
+> * Add RELAY to task commands
+
 ## Architecture 
 
 ### v0.4 - Crypto intro
