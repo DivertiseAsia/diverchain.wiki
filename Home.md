@@ -53,6 +53,16 @@ Features:
 ### v0.4.1
 > * Add RELAY to task commands
 
+### v0.5.0
+> * Integrate to divertask fronend
+> > * Update data structure to reflect the structure of the frontend
+> > * Add Comments system: `GET, POST, PUT, PATCH, DELETE /tasks/<task_id>/comments`
+> > * Add Voting path: `POST /tasks/<task_id>/vote/`
+> > * Add Vote withdrawing: `POST /tasks/<task_id>/unvote/`
+
+## v0.5.1
+> * Test add/edit/delete task from the frontend
+
 ## Architecture 
 
 ### v0.4 - Crypto intro
