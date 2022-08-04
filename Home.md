@@ -63,6 +63,14 @@ Features:
 ## v0.5.1
 > * Test add/edit/delete task from the frontend
 
+## v.0.6
+Make the data persistent. We need to save data onto the database somehow.
+> > * Spin up docker container for Postgres database
+> > * Create a data table to store tasks
+> > * Create a function to save data from Task's Hashmap into DB
+> > * Create a function to load data from DB back to Hashmap
+
+
 ## Architecture 
 
 ### v0.4 - Crypto intro
